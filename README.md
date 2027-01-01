@@ -26,4 +26,4 @@ A lightweight Terraform configuration that provisions an Amazon EC2 instance (`t
 ├── outputs.tf
 └── README.md
 
-# EC2-Security-Group-with-Terraform-AWS-provider-
+
